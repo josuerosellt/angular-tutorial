@@ -1,0 +1,71 @@
+<div class="container">
+  <h1>Primeros pasos</h1>
+
+  <p>
+    Para entender la estructura básica de una aplicación en Angular, vamos a crear un
+    componente para mostrar un mensaje en pantalla. En este caso: “Probando... Probando... 1, 2, 3...”
+    para variar del clásico “Hola Mundo”.
+  </p>
+
+  <h2>Cómo crear el componente</h2>
+
+  <p>
+    Creamos el componente con el comando del CLI:
+  </p>
+
+  <pre><code>ng generate component probando-probando</code></pre>
+  <img src="/primeros-pasos/ng_g_c_probando-probando.png" alt="..." class="tutorial-img">
+
+  <p>
+    Esto crea una carpeta <code>probando-probando/</code> dentro de <code>src/app</code> con cuatro archivos:
+  </p>
+
+  <ul>
+    <li>probando-probando.ts — la clase del componente</li>
+    <li>probando-probando.html — la plantilla que se muestra en el navegador</li>
+    <li>probando-probando.css — estilos</li>
+    <li>probando-probando.spec.ts — pruebas</li>
+  </ul>
+
+<img src="/primeros-pasos/probando_archivos.png" alt="..." class="tutorial-img">
+
+  <h3>Editar la plantilla (vista)</h3>
+  <p>
+    Abrimos <code>probando-probando.html</code> y escribimos un mensaje sencillo:
+  </p>
+
+  <pre><code>&lt;h1&gt;Le diré a todo el mundo que no me frustré absolutamente nada con este proyecto&lt;/h1&gt;</code></pre>
+
+  <img src="/primeros-pasos/probando_mensaje_código.png" alt="..." class="tutorial-img">
+
+
+  <h3>Mostrar el componente en la pantalla</h3>
+
+  <p>
+    Para visualizar este componente necesitamos dos pasos:
+  </p>
+
+  <ol>
+    <li>
+      Añadir una ruta en <code>app.routes.ts</code> (importa el componente y crea la ruta):
+      <pre><code>import &#123; ProbandoProbando &#125; from './probando-probando/probando-probando';
+
+&#123; path: 'probando', component: ProbandoProbando &#125;</code></pre>
+    </li>
+
+    <img src="/primeros-pasos/probando_routes_import.png" alt="..." class="tutorial-img">
+
+
+    <li>
+      Acceder desde el navegador:
+      <pre><code>http://localhost:4200/probando</code></pre>
+    </li>
+  </ol>
+
+  <h3>Resultado</h3>
+  <p>
+    Si todo está bien configurado, en el navegador aparece el mensaje:
+    <em>“Le diré a todo el mundo que no me frustré absolutamente nada con este proyecto”</em>.
+    <br>
+    <br>
+</div>

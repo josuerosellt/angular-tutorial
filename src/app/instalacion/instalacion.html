@@ -1,0 +1,64 @@
+<div class="container">
+  <h1>Instalación</h1>
+
+  <h2>¿Se precisa instalación?</h2>
+  <p>
+    Sí. Para desarrollar con Angular necesitamos Node.js y
+    Angular CLI.
+  </p>
+
+  <h2>Pasos para realizar la instalación</h2>
+  <ol>
+    <li>
+      Instalar Node.js<br>
+      Descargar e instalar desde nodejs.org.<br>
+      Comprobar:
+      <pre><code>node -v
+npm -v</code></pre>
+        <img src="/instalacion/versiones_node&npm.png" alt="..." class="tutorial-img">
+    </li>
+    <li>
+      Instalar Angular CLI:
+      <pre><code>npm install -g @angular/cli
+ng version</code></pre>
+        <img src="/instalacion/ng_version.png" alt="..." class="tutorial-img">
+    </li>
+    <li>
+      Crear el proyecto:
+      <pre><code>cd "C:\Users\piete\OneDrive\Desktop\Estudios\Desarrollo de Aplicaciones en Red\Laboratorios\Laboratorio 1"
+ng new angular-tutorial
+cd angular-tutorial
+ng serve -o</code></pre>
+      Se abrirá <code>http://localhost:4200/</code> en el buscador.
+    </li>
+  </ol>
+
+  <h2>Versiones necesarias</h2>
+  <ul>
+    <li>Angular CLI: 21.0.2</li>
+    <li>Node.js: 22.14.0</li>
+    <li>npm: 10.9.2 o superior</li>
+  </ul>
+  <p>Las versiones anteriores son las utilizadas en este proyecto.</p>
+
+  <h2>Rutas para tener en cuenta</h2>
+  <ul>
+    <li>Carpeta del proyecto:
+      <code>C:\Users\piete\OneDrive\Desktop\Estudios\Desarrollo de Aplicaciones en Red\Laboratorios\Laboratorio 1\angular-tutorial</code></li>
+    <li>URL de desarrollo: <code>http://localhost:4200/</code></li>
+    <li>Archivos clave:
+      <ul>
+        <li><code>src/app/app.routes.ts</code> — definición de rutas de la app</li>
+        <li><code>src/app/app.html</code> — layout principal</li>
+        <li><code>src/styles.css</code> — estilos globales</li>
+      </ul>
+    </li>
+  </ul>
+
+  <h2>¿Necesita base de datos?</h2>
+  <p>
+    No. Algular funciona en el navegador sin base de datos. únicamente sería necesaria si se conectara a una API.
+  </p>
+  <br>
+  <br>
+</div>

@@ -1,0 +1,57 @@
+<div class="container">
+  <h1>Funcionamiento</h1>
+
+  <h2>¿Actúa sobre páginas, ficheros, secciones…?</h2>
+  <p>
+    Angular es un framework SPA (Single Page Application). En lugar de cambiar de página completa,
+    renderiza componentes dentro de una sola página principal usando el &lt;router-outlet&gt;.
+    Cada sección del sitio es un componente (con su HTML, TS y CSS) al que se navega por ruta.
+  </p>
+
+  <h2>¿Cómo se editan/modifican los ficheros que actúan en el framework?</h2>
+  <p>
+    El flujo típico es: generar con CLI → editar archivos → ver cambios con recarga en caliente.
+  </p>
+  <ol>
+    <li>
+      Generar piezas con CLI<br>
+      Componentes: <code>ng g c nombre</code> &nbsp;|&nbsp; Servicios: <code>ng g s nombre</code>
+    </li>
+    <li>
+      Editar cada componente:
+      <ul>
+        <li><code>*.ts</code> → lógica (clase del componente, propiedades, métodos).</li>
+        <li><code>*.html</code> → plantilla (vista).
+
+
+        <li><code>*.css</code> → estilos del componente.</li>
+      </ul>
+    </li>
+    <li>
+      Arrancar el servidor:
+      <pre><code>ng serve -o</code></pre>
+      Al guardar cambios en <code>src/</code>, el navegador se actualiza solo.
+    </li>
+  </ol>
+
+  <h2>¿Cómo se referencian los ficheros creados desde otras aplicaciones (si es el caso)?</h2>
+
+    <p>
+      *Respuesta a esta pregunta basada en información en internet, pues no se ha aplicado a este proyecto*
+    </p>
+
+    <li>
+      Consumir datos de otra app (API REST/HTTP)<br>
+      Angular llama a endpoints externos desde un servicio:
+      <pre><code>import &#123; HttpClient &#125; from '@angular/common/http';
+
+constructor(private http: HttpClient) &#123;&#125;
+
+getUsuarios() &#123;
+  return this.http.get('https://api.miapp.com/usuarios');
+&#125;</code></pre>
+      Luego el componente se suscribe y muestra los datos.
+    </li>
+<br>
+<br>
+</div>
